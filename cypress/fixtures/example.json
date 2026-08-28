@@ -1,5 +1,11 @@
 {
-  "name": "Using fixtures to represent data",
-  "email": "hello@cypress.io",
-  "body": "Fixtures are a great way to mock data for responses to routes"
+   "usernamefield": "[data-test='username']",
+    "passwordfield": "[data-test='password']",
+    "loginbutton": "[data-test='login-button']",
+    "StandardUser" : "standard_user",
+    "LockedUser" : "locked_out_user",
+    "problemUser" :"problem_user",
+     "glitchUser": " performance_glitch_user",
+     "password" : "secret_sauce"
+
 }
